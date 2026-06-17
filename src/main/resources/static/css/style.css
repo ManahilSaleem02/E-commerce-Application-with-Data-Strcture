@@ -1,0 +1,56 @@
+/* ============================================================
+   style.css  -  simple styling for the student project.
+   We rely mostly on Bootstrap and add only a few small tweaks
+   so the pages look clean and tidy (not fancy or animated).
+   ============================================================ */
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* The top navigation bar */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* Dashboard summary cards */
+.stat-card {
+    color: #fff;
+    border: none;
+}
+
+.stat-card .display-6 {
+    font-weight: bold;
+}
+
+.card-products  { background-color: #0d6efd; }  /* blue  */
+.card-orders    { background-color: #198754; }  /* green */
+.card-categories{ background-color: #fd7e14; }  /* orange */
+
+/* Section headings */
+.section-title {
+    margin-top: 25px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Small note that explains which data structure powers a page */
+.ds-note {
+    background-color: #fff3cd;
+    border: 1px solid #ffe69c;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+    color: #664d03;
+}
+
+/* Make tables sit on a white card */
+.table-card {
+    background: #fff;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
